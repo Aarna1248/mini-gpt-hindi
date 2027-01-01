@@ -50,7 +50,7 @@ to separate these effects.
 - [ ] Attention heatmap dashboard
 
 ## What I learned / what went wrong
-(Write 3-4 sentences in your own words here before committing.)
+
 
 ## Limitations
 - Small model and short training, and each experiment is run once
